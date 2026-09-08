@@ -35,5 +35,5 @@ Atualmente estou focada em desenvolver minhas habilidades na área de programaç
 
 
 ##  Contato
-- LinkedIn: (https://www.linkedin.com/in/let%C3%ADcia-bastos-b1851b3b8/)  
+- LinkedIn: (www.linkedin.com/in/letícia-bastos-b1851b3b8)  
 - Email: msleticiabastos@gmail.com
