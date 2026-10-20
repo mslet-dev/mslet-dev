@@ -26,12 +26,8 @@ Atualmente estou focada em desenvolver minhas habilidades na área de programaç
 
 
 ## Tecnologias e ferramentas
-- Python  
-- Java  
-- HTML e CSS  
-- Git e GitHub  
+- Python   
 - VS Code
-- Intellij Idea
 
 
 ##  Contato
